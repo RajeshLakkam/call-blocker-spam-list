@@ -1,14 +1,8 @@
 [
   {
-    "number": "+911500000001",
-    "name": "Test allowed number 1",
-    "details": "Test entry for the allow list. Example entry — replace with real numbers.",
-    "category": "TRUSTED"
-  },
-  {
-    "number": "+911500000002",
-    "name": "Test allowed number 2",
-    "details": "Test entry for the allow list. Example entry — replace with real numbers.",
+    "number": "+918035037777",
+    "name": "Flipkart delivery",
+    "details": "ekart delivery in Bangalore.",
     "category": "TRUSTED"
   }
 ]
